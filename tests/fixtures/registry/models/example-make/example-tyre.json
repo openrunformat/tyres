@@ -1,0 +1,43 @@
+{
+  "uid": "01a19c89-ee4a-7000-8000-000000000001",
+  "id": "example-make/example-tyre",
+  "make": {
+    "id": "example-make",
+    "name": "Example Make",
+    "names": { "en": "Example Make", "es": "Marca de ejemplo" },
+    "external": [{ "system": "wikidata", "id": "Q999999998", "scope": "make" }]
+  },
+  "name": "Example Tyre",
+  "names": { "es": "Neumático de ejemplo" },
+  "external": [{ "system": "wikidata", "id": "Q999999999", "scope": "model" }],
+  "category": "track-day",
+  "years": { "from": 2018, "to": 2022 },
+  "sizes": [
+    { "size": "245/40 R18" },
+    { "size": "225/45 R17", "service": ["94W"] },
+    { "size": "265/35 R20", "zr": true, "above300": true, "service": ["99Y", "95Y"] },
+    { "size": "255/40 R17", "zr": true, "service": ["94Y"] },
+    { "size": "27/68 R18", "measured": { "treadWidthMm": 285, "overallDiameterMm": 682 } },
+    { "size": "22.0x8.0 D13" },
+    { "size": "6.00 D13" }
+  ],
+  "provenance": [
+    {
+      "id": "p1",
+      "method": "official",
+      "source": "Synthetic catalogue",
+      "url": "https://example.com/catalogue",
+      "contributor": "example",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "p2",
+      "method": "published",
+      "source": "Synthetic reference",
+      "licence": "CC-BY-4.0",
+      "attribution": "Synthetic attribution",
+      "contributor": "example",
+      "date": "2026-12-07"
+    }
+  ]
+}
