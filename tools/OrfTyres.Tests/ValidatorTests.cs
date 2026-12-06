@@ -273,6 +273,33 @@ public class ValidatorTests
             f => f.Code == "schema" && f.Path == "/category");
 
     [Fact]
+    public void Procedencia_de_distribuidor_con_url_es_valida() =>
+        Assert.Empty(Validate((TestRegistry.Model, ModelWith(j => j["provenance"]![0]!["method"] = "retailer"))));
+
+    [Fact]
+    public void Procedencia_de_distribuidor_sin_url()
+    {
+        var findings = Validate((TestRegistry.Model, ModelWith(j =>
+        {
+            var p = j["provenance"]![0]!.AsObject();
+            p["method"] = "retailer";
+            p.Remove("url");
+        })));
+        var f = Assert.Single(findings);
+        Assert.Equal(("provenance", "/provenance/0"), (f.Code, f.Path));
+    }
+
+    [Fact]
+    public void Procedencia_de_distribuidor_sin_fuente_ni_url() =>
+        Assert.Contains(Validate((TestRegistry.Model, ModelWith(j =>
+        {
+            var p = j["provenance"]![0]!.AsObject();
+            p["method"] = "retailer";
+            p.Remove("source");
+            p.Remove("url");
+        }))), f => f.Code == "provenance" && f.Path == "/provenance/0");
+
+    [Fact]
     public void Procedencia_medida_no_se_admite() =>
         Assert.Contains(Validate((TestRegistry.Model, ModelWith(j => j["provenance"]![0]!["method"] = "measured"))),
             f => f.Code == "schema");

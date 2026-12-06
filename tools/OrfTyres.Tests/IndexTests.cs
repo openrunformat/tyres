@@ -51,9 +51,31 @@ public class IndexTests
         AssertSchema(text);
     }
 
+    [Theory]
+    [InlineData("official", "published", "official")]
+    [InlineData("retailer", "published", "retailer")]
+    [InlineData("retailer", "retailer", "retailer")]
+    public void Calidad_de_las_fuentes(string first, string second, string expected)
+    {
+        var model = TestRegistry.With(TestRegistry.Model, j =>
+        {
+            j["provenance"]![0]!["method"] = first;
+            j["provenance"]![1]!["method"] = second;
+            if (second == "retailer")
+            {
+                j["provenance"]![1]!.AsObject().Remove("licence");
+                j["provenance"]![1]!.AsObject().Remove("attribution");
+                j["provenance"]![1]!["url"] = "https://example.com/shop";
+            }
+        });
+        var text = IndexBuilder.Build(TestRegistry.Create((TestRegistry.Model, model)), GeneratedAt);
+        Assert.Equal(expected, JsonNode.Parse(text)!["models"]![0]!["sourceQuality"]!.GetValue<string>());
+        AssertSchema(text);
+    }
+
     [Fact]
-    public void Indice_de_version_2() =>
-        Assert.Equal(2, JsonNode.Parse(IndexBuilder.Build(TestRegistry.Create(), GeneratedAt))!["version"]!.GetValue<int>());
+    public void Indice_de_version_3() =>
+        Assert.Equal(3, JsonNode.Parse(IndexBuilder.Build(TestRegistry.Create(), GeneratedAt))!["version"]!.GetValue<int>());
 
     [Fact]
     public void Generar_dos_veces_da_los_mismos_bytes()

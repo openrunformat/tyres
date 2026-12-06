@@ -35,7 +35,7 @@ public static class IndexBuilder
         using (var w = new Utf8JsonWriter(buffer, options))
         {
             w.WriteStartObject();
-            w.WriteNumber("version", 2);
+            w.WriteNumber("version", 3);
             w.WriteString("generatedAt", generatedAt.ToUniversalTime().ToString("yyyy-MM-dd'T'HH:mm:ss'Z'", CultureInfo.InvariantCulture));
             w.WriteString("source", Source);
             w.WriteString("licence", "CC0-1.0");
@@ -113,6 +113,9 @@ public static class IndexBuilder
             w.WriteEndObject();
         }
         w.WriteEndArray();
+
+        var methods = SemanticChecks.Arr(j, "provenance").Select(p => SemanticChecks.Str(p!.AsObject(), "method")).ToHashSet();
+        w.WriteString("sourceQuality", methods.Contains("official") ? "official" : methods.Contains("retailer") ? "retailer" : "published");
 
         w.WriteStartArray("attribution");
         var attributions = SemanticChecks.Arr(j, "provenance")

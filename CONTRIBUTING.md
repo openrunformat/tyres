@@ -12,7 +12,8 @@ every file must be useful to many people, so the rules below are strict.
 
 ## What does not belong here
 
-- Prices, stock, retailers, test results, ratings or opinions.
+- Prices, stock, lists of shops, test results, ratings or opinions. (A distributor's catalogue page can be a
+  `retailer` source for sizes, see Provenance; nothing about the shop itself is recorded.)
 - Retreaded or one-off tyres, tyres for a single team, and personal data of any kind.
 - Text, pictures or tables copied from catalogues, websites or databases. A contributor reads the source and records
   the values (names, sizes, years); nothing else is copied.
@@ -164,8 +165,13 @@ Every model file lists where its facts come from in `provenance`:
 |---|---|---|
 | `official` | Published by the tyre maker (catalogue page or PDF, product sheet, press release) or by a vehicle maker (tyre approval list, owner's manual, technical bulletin) | `source` or `url` |
 | `published` | Another public source: a public register such as the EU product database for tyre labels (EPREL), or a public database such as Wikidata | `source` or `url`; `attribution` for CC BY |
+| `retailer` | The catalogue of the maker's distributor or importer for a country; not a general web shop or marketplace | `url` of the pages read |
 
 - Prefer the tyre maker's own catalogue. Say in `notes` what you read and when (catalogues change).
+- A `retailer` source is weaker than the maker's. Use it only when the maker's own catalogue cannot be read, and say
+  in `notes` which maker address you tried and why it failed (no answer, no size list, ...). Replace it with a maker
+  source when one appears. Record the page addresses only, never the names of the people or the company that run the
+  shop. The index marks a model whose facts rest on such a source with `sourceQuality: "retailer"`.
 - Facts are not copied as text. When a source has a licence, it must be `CC0-1.0` or `CC-BY-4.0` (with its
   `attribution` text). Wikipedia is not a source.
 - EPREL entries are supplier declarations. Record the facts read there (sizes and service descriptions), cite every
@@ -184,4 +190,6 @@ only the item itself; do not copy lists from the database. To accept a new syste
       text; `zr` and `above300` set where the source prints ZR and `(..Y)`; `D` or `R` for a hyphen only as the source says; `measured` only from
       a maker's table.
 - [ ] No prices, opinions, copied text or personal data.
+- [ ] A `retailer` source is the maker's distributor or importer, has its page addresses and says in `notes` why no
+      maker source could be used.
 - [ ] Ids follow the rules above; no uid was changed.

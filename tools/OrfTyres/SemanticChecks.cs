@@ -133,6 +133,8 @@ internal static class SemanticChecks
                 add($"{pp}/id", "provenance", $"Provenance '{Str(p, "id")}' appears more than once.");
             if (Str(p, "source") is null && Str(p, "url") is null)
                 add(pp, "provenance", "Every source needs a 'source' or a 'url' that others can check.");
+            else if (Str(p, "method") == "retailer" && Str(p, "url") is null)
+                add(pp, "provenance", "A 'retailer' source needs the 'url' of the pages read.");
             var licence = Str(p, "licence");
             if (licence is not null && !AllowedLicences.Contains(licence, StringComparer.Ordinal))
                 add($"{pp}/licence", "provenance", $"Licence '{licence}' is not compatible; use CC0-1.0 or CC-BY-4.0.");

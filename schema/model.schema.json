@@ -93,7 +93,7 @@
       "required": ["id", "method", "contributor", "date"],
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9-]{1,32}$" },
-        "method": { "enum": ["official", "published"] },
+        "method": { "enum": ["official", "published", "retailer"] },
         "source": { "type": "string", "minLength": 1 },
         "licence": { "type": "string", "minLength": 1 },
         "attribution": { "type": "string", "minLength": 1 },

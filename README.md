@@ -35,11 +35,14 @@ Applications download one file, `dist/index.json`:
 Its shape is described by [`schema/index.schema.json`](schema/index.schema.json). It contains every model with its make,
 category (or `null` when no source gives one), years (or `null`) and sizes. Each size keeps the text the maker prints
 (in the registry's notation) and, in addition, its values in millimetres: `key`, `form` (`metric`, `racing` or
+category (or `null` when no source gives one), years (or `null`) and sizes. Each size keeps the text the maker prints
+(in the registry's notation) and, in addition, its values in millimetres: `key`, `form` (`metric`, `racing` or
 `inch`), `construction` (`radial`, `bias` or `bias-belted`), `sectionWidthMm`, `treadWidthMm` or `nominalWidthMm`,
 `diameterMm`, `aspect`, `rimIn`, `rimMm`, the `zr` and `above300` flags, the `measured` dimensions when a maker's
 table gives them, and its service descriptions. Compare sizes by `key`, never by text. Contributor details stay in the
-model files; the index keeps only the attribution texts of the sources. The index `version` changes whenever its shape
-changes.
+model files; the index keeps only the attribution texts of the sources, and `sourceQuality` says whether the facts
+rest on a maker's document (`official`), another public source (`published`) or only a distributor's catalogue
+(`retailer`). The index `version` changes whenever its shape changes.
 
 ## Commands
 
