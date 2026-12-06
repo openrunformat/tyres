@@ -9,7 +9,7 @@
   },
   "name": "Advan Neova AD08RS",
   "names": { "en": "Advan Neova AD08RS", "es": "Advan Neova AD08RS", "ja": "Advan Neova AD08RS" },
-  "category": "street",
+  "category": "track-day",
   "sizes": [
     { "size": "195/50 R15", "service": ["82V"] },
     { "size": "225/45 R16", "service": ["89W"] },
@@ -25,7 +25,7 @@
       "url": "https://www.yokohama.eu/tyres/advan-neova-ad08rs/",
       "contributor": "Open Run Format maintainers",
       "date": "2026-12-07",
-      "notes": "Sizes listed on the page on 7 December 2026, with load index and speed symbol. Yokohama lists the usage as sport and describes a street-legal tyre for tuning cars and club racers: category street. This is the name Yokohama uses in Europe; the AD08R sold in other markets is not recorded here."
+      "notes": "Sizes listed on the page on 7 December 2026, with load index and speed symbol. Yokohama lists the usage as sport and names tuning cars and club racers as its applications; its Spanish page (https://www.yokohama.eu/es/neumaticos/advan-neova-ad08rs/) calls it a competition tyre approved for road use and lists the same five sizes: category track-day. This is the name Yokohama uses in Europe; the AD08R sold in other markets is not recorded here."
     },
     {
       "id": "wikidata",
