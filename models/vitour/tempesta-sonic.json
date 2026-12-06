@@ -1,0 +1,43 @@
+{
+  "uid": "01a24db4-770c-71ba-81c4-56423356a18f",
+  "id": "vitour/tempesta-sonic",
+  "make": { "id": "vitour", "name": "Vitour", "names": { "en": "Vitour", "es": "Vitour", "ja": "Vitour" } },
+  "name": "Tempesta Sonic",
+  "names": { "en": "Tempesta Sonic", "es": "Tempesta Sonic", "ja": "Tempesta Sonic" },
+  "sizes": [
+    { "size": "245/40 R17", "zr": true },
+    { "size": "245/40 R18", "zr": true },
+    { "size": "255/35 R18", "zr": true },
+    { "size": "265/35 R18", "zr": true },
+    { "size": "275/35 R18", "zr": true },
+    { "size": "295/30 R18", "zr": true },
+    { "size": "305/35 R18", "zr": true },
+    { "size": "315/30 R18", "zr": true },
+    { "size": "345/30 R18", "zr": true },
+    { "size": "275/35 R19", "zr": true },
+    { "size": "285/30 R19", "zr": true },
+    { "size": "295/30 R19" },
+    { "size": "305/30 R19" },
+    { "size": "325/30 R19" },
+    { "size": "245/35 R20", "zr": true },
+    { "size": "275/35 R20", "zr": true },
+    { "size": "285/30 R20", "zr": true },
+    { "size": "295/30 R20", "zr": true },
+    { "size": "305/30 R20" },
+    { "size": "265/35 R21", "zr": true },
+    { "size": "305/30 R21", "zr": true },
+    { "size": "335/30 R21", "zr": true },
+    { "size": "345/25 R21" }
+  ],
+  "provenance": [
+    {
+      "id": "vitourmotorsport-es",
+      "method": "retailer",
+      "source": "Vitour distributor's catalogue for Spain, Tempesta Sonic product pages by rim diameter, vitourmotorsport.es",
+      "url": "https://vitourmotorsport.es/categoria-producto/tempesta-sonic/",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Sizes on the pages https://vitourmotorsport.es/producto/r17-tempesta-sonic/, https://vitourmotorsport.es/producto/r18-tempesta-sonic/, https://vitourmotorsport.es/producto/r19-tempesta-sonic/, https://vitourmotorsport.es/producto/r20-tempesta-sonic/, https://vitourmotorsport.es/producto/r20-tempesta-sonic-2/, read on 7 December 2026, with load index and speed symbol where given; the XL marking is left out. The maker's own catalogue could not be read on 7 December 2026: https://www.vitour.com/ did not answer (connection timed out), https://www.vitourtires.com/ refused the request (HTTP 403) and https://vitourtire.com/ shows only a coming-soon page. This distributor's catalogue for Spain is the source until a maker source is found. The pages give only the UTQG grading (treadwear 200, traction AA, temperature A), not the kind of tyre, so no category is recorded. The page at r20-tempesta-sonic-2 lists the 21-inch sizes; these pages give no load index or speed symbol."
+    }
+  ]
+}
