@@ -1,0 +1,69 @@
+{
+  "uid": "01a24da1-8cab-70fb-b8bb-57658e65bae1",
+  "id": "yokohama/advan-neova-ad09",
+  "make": {
+    "id": "yokohama",
+    "name": "Yokohama",
+    "names": { "en": "Yokohama", "es": "Yokohama", "ja": "ヨコハマ" },
+    "external": [{ "system": "wikidata", "id": "Q1471756", "scope": "make" }]
+  },
+  "name": "Advan Neova AD09",
+  "names": { "en": "Advan Neova AD09", "es": "Advan Neova AD09", "ja": "Advan Neova AD09" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "255/40 R17", "service": ["98W"] },
+    { "size": "255/45 R17", "service": ["102W"] },
+    { "size": "225/45 R18", "service": ["95W"] },
+    { "size": "245/40 R18", "service": ["97W"] },
+    { "size": "245/45 R18", "service": ["100W"] },
+    { "size": "255/40 R18", "service": ["99W"] },
+    { "size": "265/35 R18", "service": ["97W"] },
+    { "size": "265/40 R18", "service": ["101W"] },
+    { "size": "275/40 R18", "service": ["103W"] },
+    { "size": "285/30 R18", "service": ["97W"] },
+    { "size": "295/30 R18", "service": ["98W"] },
+    { "size": "295/35 R18", "service": ["103W"] },
+    { "size": "245/40 R19", "service": ["98W"] },
+    { "size": "255/35 R19", "service": ["96W"] },
+    { "size": "255/40 R19", "service": ["100W"] },
+    { "size": "265/35 R19", "service": ["98W"] },
+    { "size": "275/30 R19", "service": ["96W"] },
+    { "size": "275/35 R19", "service": ["100W"] },
+    { "size": "285/35 R19", "service": ["103W"] },
+    { "size": "295/30 R19", "service": ["100W"] },
+    { "size": "305/30 R19", "service": ["102W"] },
+    { "size": "325/30 R19", "service": ["105W"] },
+    { "size": "245/40 R20", "service": ["99W"] },
+    { "size": "255/35 R20", "service": ["97W"] },
+    { "size": "255/40 R20", "service": ["101W"] },
+    { "size": "275/30 R20", "service": ["97W"] },
+    { "size": "285/30 R20", "service": ["99W"] },
+    { "size": "285/35 R20", "service": ["104W"] },
+    { "size": "295/30 R20", "service": ["101W"] },
+    { "size": "295/35 R20", "service": ["105W"] },
+    { "size": "305/30 R20", "service": ["103W"] },
+    { "size": "335/30 R20", "service": ["108W"] },
+    { "size": "325/30 R21", "service": ["108W"] }
+  ],
+  "provenance": [
+    {
+      "id": "yokohama-ad09",
+      "method": "official",
+      "source": "Yokohama, ADVAN NEOVA AD09 product page with its size list, yokohama.eu",
+      "url": "https://www.yokohama.eu/tyres/advan-neova-ad09/",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Sizes listed on the page on 7 December 2026, with load index and speed symbol. Yokohama names club racers, sports cars and tuning cars as its applications and long-lasting circuit wear as a benefit: category track-day."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Yokohama (Q1471756)",
+      "url": "https://www.wikidata.org/wiki/Q1471756",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

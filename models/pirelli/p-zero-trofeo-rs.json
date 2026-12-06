@@ -1,0 +1,66 @@
+{
+  "uid": "01a24da1-8c86-7c72-ab55-d3b46945bef4",
+  "id": "pirelli/p-zero-trofeo-rs",
+  "make": {
+    "id": "pirelli",
+    "name": "Pirelli",
+    "names": { "en": "Pirelli", "es": "Pirelli", "ja": "ピレリ" },
+    "external": [{ "system": "wikidata", "id": "Q207770", "scope": "make" }]
+  },
+  "name": "P Zero Trofeo RS",
+  "names": { "en": "P Zero Trofeo RS", "es": "P Zero Trofeo RS", "ja": "P Zero Trofeo RS" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "225/40 R18", "zr": true },
+    { "size": "235/40 R18", "zr": true },
+    { "size": "245/40 R18", "zr": true },
+    { "size": "265/35 R18", "zr": true },
+    { "size": "295/30 R18", "zr": true },
+    { "size": "235/35 R19", "zr": true },
+    { "size": "245/35 R19", "zr": true },
+    { "size": "265/35 R19", "zr": true },
+    { "size": "275/35 R19", "zr": true },
+    { "size": "305/30 R19", "zr": true, "above300": true, "service": ["98Y"] },
+    { "size": "315/30 R19", "zr": true, "above300": true, "service": ["100Y"] },
+    { "size": "325/30 R19", "zr": true },
+    { "size": "245/35 R20", "zr": true },
+    { "size": "255/35 R20", "zr": true },
+    { "size": "265/35 R20", "zr": true },
+    { "size": "275/35 R20", "zr": true },
+    { "size": "285/30 R20", "zr": true },
+    { "size": "295/30 R20", "zr": true },
+    { "size": "305/30 R20", "zr": true },
+    { "size": "305/35 R20", "zr": true },
+    { "size": "335/30 R20", "zr": true },
+    { "size": "265/35 R21", "zr": true },
+    { "size": "295/30 R21", "zr": true },
+    { "size": "305/30 R21", "zr": true },
+    { "size": "315/30 R21", "zr": true },
+    { "size": "325/30 R21", "zr": true },
+    { "size": "335/30 R21", "zr": true },
+    { "size": "275/35 R22", "zr": true },
+    { "size": "315/30 R22", "zr": true },
+    { "size": "325/30 R22", "zr": true }
+  ],
+  "provenance": [
+    {
+      "id": "pirelli-trofeo-rs",
+      "method": "official",
+      "source": "Pirelli, P ZERO TROFEO RS product sheet with its technical data, pirelli.com",
+      "url": "https://www.pirelli.com/tyres/en-ww/motorsport/all-tyres/products-sheet/p-zero-trofeo-rs",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Sizes in the technical data on 7 December 2026; the service description is recorded where the page gives one, and homologation variants of the same size are one size here. Pirelli says the tyre is approved for road use and gives its recommendations for track driving: category track-day."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Pirelli (Q207770)",
+      "url": "https://www.wikidata.org/wiki/Q207770",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "uid": "01a24da1-8cbe-7e15-99e7-02edaf536cad",
+  "id": "bridgestone/potenza-race",
+  "make": {
+    "id": "bridgestone",
+    "name": "Bridgestone",
+    "names": { "en": "Bridgestone", "es": "Bridgestone", "ja": "ブリヂストン" },
+    "external": [{ "system": "wikidata", "id": "Q179433", "scope": "make" }]
+  },
+  "name": "Potenza Race",
+  "names": { "en": "Potenza Race", "es": "Potenza Race", "ja": "Potenza Race" },
+  "category": "track-day",
+  "sizes": [{ "size": "245/35 R19" }],
+  "provenance": [
+    {
+      "id": "bridgestone-potenza-race",
+      "method": "official",
+      "source": "Bridgestone, Potenza Race product page, bridgestone.co.uk",
+      "url": "https://www.bridgestone.co.uk/car-tyres/summer-tyres-potenza/race",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Read on 7 December 2026. Bridgestone describes the Potenza Race as a semi-slick tyre for the track: category track-day. The page has no size list; size 245/35 R19 is the size named in its test notes. Other sizes are not recorded until a maker's list is found."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Bridgestone (Q179433)",
+      "url": "https://www.wikidata.org/wiki/Q179433",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}
