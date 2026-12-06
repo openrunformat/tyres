@@ -1,0 +1,3865 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T12:00:00Z",
+  "source": "https://github.com/openrunformat/tyres",
+  "licence": "CC0-1.0",
+  "models": [
+    {
+      "id": "bridgestone/potenza-s02-a",
+      "uid": "01a24da1-8c17-7141-8929-7adc2275ef59",
+      "make": {
+        "id": "bridgestone",
+        "name": "Bridgestone",
+        "names": {
+          "en": "Bridgestone",
+          "es": "Bridgestone",
+          "ja": "ブリヂストン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q179433",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Potenza S02 A",
+      "names": {
+        "en": "Potenza S02 A",
+        "es": "Potenza S02 A",
+        "ja": "Potenza S02 A"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "285/30 R18",
+          "key": "s285/628 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 628,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "continental/contisportcontact-2",
+      "uid": "01a24da1-8c29-7da2-8203-e50f7a9a33bd",
+      "make": {
+        "id": "continental",
+        "name": "Continental",
+        "names": {
+          "en": "Continental",
+          "es": "Continental",
+          "ja": "コンチネンタル"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q163241",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "ContiSportContact 2",
+      "names": {
+        "en": "ContiSportContact 2",
+        "es": "ContiSportContact 2",
+        "ja": "ContiSportContact 2"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "285/30 R18",
+          "key": "s285/628 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 628,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "dunlop/sport-maxx-race",
+      "uid": "01a24da1-8c3b-7aee-977c-c21d89108068",
+      "make": {
+        "id": "dunlop",
+        "name": "Dunlop",
+        "names": {
+          "en": "Dunlop",
+          "es": "Dunlop",
+          "ja": "ダンロップ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q168241",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Sport Maxx Race",
+      "names": {
+        "en": "Sport Maxx Race",
+        "es": "Sport Maxx Race",
+        "ja": "Sport Maxx Race"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "dunlop/sport-maxx-race-2",
+      "uid": "01a24da1-8c4e-7590-9409-4c17ea413492",
+      "make": {
+        "id": "dunlop",
+        "name": "Dunlop",
+        "names": {
+          "en": "Dunlop",
+          "es": "Dunlop",
+          "ja": "ダンロップ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q168241",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Sport Maxx Race 2",
+      "names": {
+        "en": "Sport Maxx Race 2",
+        "es": "Sport Maxx Race 2",
+        "ja": "Sport Maxx Race 2"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "goodyear/eagle-f1-supersport-rs",
+      "uid": "01a24da1-8c61-73d3-8e82-eb06939350c1",
+      "make": {
+        "id": "goodyear",
+        "name": "Goodyear",
+        "names": {
+          "en": "Goodyear",
+          "es": "Goodyear",
+          "ja": "グッドイヤー"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q620875",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Eagle F1 SuperSport RS",
+      "names": {
+        "en": "Eagle F1 SuperSport RS",
+        "es": "Eagle F1 SuperSport RS",
+        "ja": "Eagle F1 SuperSport RS"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport",
+      "uid": "01a24da1-8b5e-7d9f-9b99-a8cb407637e6",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport",
+      "names": {
+        "en": "Pilot Sport",
+        "es": "Pilot Sport",
+        "ja": "Pilot Sport"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "285/30 R18",
+          "key": "s285/628 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 628,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport-2",
+      "uid": "01a24da1-8b71-7ec4-bcc8-6ab7ad71131a",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport 2",
+      "names": {
+        "en": "Pilot Sport 2",
+        "es": "Pilot Sport 2",
+        "ja": "Pilot Sport 2"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "235/40 R18",
+          "key": "s235/645 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 645,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport-4-s",
+      "uid": "01a24da1-8b83-79fc-bba0-d8f53662a892",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport 4 S",
+      "names": {
+        "en": "Pilot Sport 4 S",
+        "es": "Pilot Sport 4 S",
+        "ja": "Pilot Sport 4 S"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport-cup",
+      "uid": "01a24da1-8b95-7e21-b3b7-908d8cf5673e",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport Cup",
+      "names": {
+        "en": "Pilot Sport Cup",
+        "es": "Pilot Sport Cup",
+        "ja": "Pilot Sport Cup"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "235/35 R19",
+          "key": "s235/647 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 647,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "87Y"
+          ]
+        },
+        {
+          "size": "245/35 R19",
+          "key": "s245/654 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 654,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "89Y"
+          ]
+        },
+        {
+          "size": "305/30 R19",
+          "key": "s305/666 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 666,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "325/30 R19",
+          "key": "s325/678 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 678,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport-cup-2",
+      "uid": "01a24da1-8ba7-7655-b5a0-b6fd6eff07c0",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport Cup 2",
+      "names": {
+        "en": "Pilot Sport Cup 2",
+        "es": "Pilot Sport Cup 2",
+        "ja": "Pilot Sport Cup 2"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "235/35 R19",
+          "key": "s235/647 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 647,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "235/40 R19",
+          "key": "s235/671 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 671,
+          "aspect": 40,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "96Y"
+          ]
+        },
+        {
+          "size": "245/35 R19",
+          "key": "s245/654 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 654,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "255/35 R19",
+          "key": "s255/661 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 661,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "96Y"
+          ]
+        },
+        {
+          "size": "265/35 R19",
+          "key": "s265/668 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 668,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "275/35 R19",
+          "key": "s275/675 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 675,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "100Y"
+          ]
+        },
+        {
+          "size": "305/30 R19",
+          "key": "s305/666 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 666,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "325/30 R19",
+          "key": "s325/678 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 678,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "245/30 R20",
+          "key": "s245/655 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 655,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "90Y"
+          ]
+        },
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y",
+            "91Y"
+          ]
+        },
+        {
+          "size": "255/35 R20",
+          "key": "s255/687 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 687,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y",
+            "99Y"
+          ]
+        },
+        {
+          "size": "285/30 R20",
+          "key": "s285/679 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 679,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "295/30 R20",
+          "key": "s295/685 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 685,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "305/35 R20",
+          "key": "s305/722 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 722,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "107Y"
+          ]
+        },
+        {
+          "size": "315/30 R20",
+          "key": "s315/697 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 697,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "325/30 R20",
+          "key": "s325/703 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 703,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "106Y"
+          ]
+        },
+        {
+          "size": "335/30 R20",
+          "key": "s335/709 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 335,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 709,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        },
+        {
+          "size": "345/30 R20",
+          "key": "s345/715 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 345,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 715,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "106Y"
+          ]
+        },
+        {
+          "size": "275/35 R21",
+          "key": "s275/726 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 726,
+          "aspect": 35,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "315/30 R21",
+          "key": "s315/722 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 722,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y",
+            "108Y"
+          ]
+        },
+        {
+          "size": "335/30 R21",
+          "key": "s335/734 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 335,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 734,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "109Y"
+          ]
+        },
+        {
+          "size": "345/30 R21",
+          "key": "s345/740 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 345,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 740,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "111Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "michelin/pilot-sport-cup-2-r",
+      "uid": "01a24da1-8bba-7f4c-8b71-d86688656276",
+      "make": {
+        "id": "michelin",
+        "name": "Michelin",
+        "names": {
+          "en": "Michelin",
+          "es": "Michelin",
+          "ja": "ミシュラン"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q151107",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Pilot Sport Cup 2 R",
+      "names": {
+        "en": "Pilot Sport Cup 2 R",
+        "es": "Pilot Sport Cup 2 R",
+        "ja": "Pilot Sport Cup 2 R"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "285/35 R19",
+          "key": "s285/682 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 682,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "255/35 R20",
+          "key": "s255/687 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 687,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "275/30 R20",
+          "key": "s275/673 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 673,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "275/35 R20",
+          "key": "s275/701 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 701,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "285/30 R20",
+          "key": "s285/679 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 679,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "295/30 R20",
+          "key": "s295/685 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 685,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "305/35 R20",
+          "key": "s305/722 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 722,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "107Y"
+          ]
+        },
+        {
+          "size": "315/30 R20",
+          "key": "s315/697 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 697,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "315/35 R20",
+          "key": "s315/729 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 729,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "110Y"
+          ]
+        },
+        {
+          "size": "325/30 R20",
+          "key": "s325/703 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 703,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y",
+            "106Y"
+          ]
+        },
+        {
+          "size": "335/30 R20",
+          "key": "s335/709 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 335,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 709,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        },
+        {
+          "size": "345/30 R20",
+          "key": "s345/715 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 345,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 715,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "106Y"
+          ]
+        },
+        {
+          "size": "315/30 R21",
+          "key": "s315/722 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 722,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        },
+        {
+          "size": "345/25 R21",
+          "key": "s345/706 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 345,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 706,
+          "aspect": 25,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "345/30 R21",
+          "key": "s345/740 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 345,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 740,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "111Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "pirelli/p-zero-asimmetrico",
+      "uid": "01a24da1-8bcc-728b-b8b3-2ad9bf7fc595",
+      "make": {
+        "id": "pirelli",
+        "name": "Pirelli",
+        "names": {
+          "en": "Pirelli",
+          "es": "Pirelli",
+          "ja": "ピレリ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q207770",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "P Zero Asimmetrico",
+      "names": {
+        "en": "P Zero Asimmetrico",
+        "es": "P Zero Asimmetrico",
+        "ja": "P Zero Asimmetrico"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "285/30 R18",
+          "key": "s285/628 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 628,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "pirelli/p-zero-corsa",
+      "uid": "01a24da1-8bf2-7bb8-8874-67f2ce864cb3",
+      "make": {
+        "id": "pirelli",
+        "name": "Pirelli",
+        "names": {
+          "en": "Pirelli",
+          "es": "Pirelli",
+          "ja": "ピレリ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q207770",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "P Zero Corsa",
+      "names": {
+        "en": "P Zero Corsa",
+        "es": "P Zero Corsa",
+        "ja": "P Zero Corsa"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "235/40 R18",
+          "key": "s235/645 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 645,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": []
+        },
+        {
+          "size": "235/35 R19",
+          "key": "s235/647 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 647,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "305/30 R19",
+          "key": "s305/666 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 666,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "pirelli/p-zero-rosso-asimmetrico",
+      "uid": "01a24da1-8bdf-7762-9ecf-fce1b92ce6cb",
+      "make": {
+        "id": "pirelli",
+        "name": "Pirelli",
+        "names": {
+          "en": "Pirelli",
+          "es": "Pirelli",
+          "ja": "ピレリ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q207770",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "P Zero Rosso Asimmetrico",
+      "names": {
+        "en": "P Zero Rosso Asimmetrico",
+        "es": "P Zero Rosso Asimmetrico",
+        "ja": "P Zero Rosso Asimmetrico"
+      },
+      "external": [],
+      "category": "street",
+      "years": null,
+      "sizes": [
+        {
+          "size": "235/40 R18",
+          "key": "s235/645 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 645,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "pirelli/p-zero-trofeo-r",
+      "uid": "01a24da1-8c05-7d85-8623-aa9675e78415",
+      "make": {
+        "id": "pirelli",
+        "name": "Pirelli",
+        "names": {
+          "en": "Pirelli",
+          "es": "Pirelli",
+          "ja": "ピレリ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q207770",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "P Zero Trofeo R",
+      "names": {
+        "en": "P Zero Trofeo R",
+        "es": "P Zero Trofeo R",
+        "ja": "P Zero Trofeo R"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "205/45 R17",
+          "key": "s205/616 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 616,
+          "aspect": 45,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "88Y"
+          ]
+        },
+        {
+          "size": "255/40 R17",
+          "key": "s255/636 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 636,
+          "aspect": 40,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": true,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        },
+        {
+          "size": "205/40 R18",
+          "key": "s205/621 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 621,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "86Y"
+          ]
+        },
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "92Y"
+          ]
+        },
+        {
+          "size": "235/40 R18",
+          "key": "s235/645 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 645,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "245/40 R18",
+          "key": "s245/653 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 653,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "255/35 R18",
+          "key": "s255/636 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 636,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        },
+        {
+          "size": "265/35 R18",
+          "key": "s265/643 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 643,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "265/40 R18",
+          "key": "s265/669 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 669,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "225/35 R19",
+          "key": "s225/640 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 640,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "88Y"
+          ]
+        },
+        {
+          "size": "235/35 R19",
+          "key": "s235/647 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 647,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "245/35 R19",
+          "key": "s245/654 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 654,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "255/30 R19",
+          "key": "s255/636 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 636,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "265/30 R19",
+          "key": "s265/642 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 642,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "265/35 R19",
+          "key": "s265/668 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 668,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "285/35 R19",
+          "key": "s285/682 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 682,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "295/30 R19",
+          "key": "s295/660 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 660,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "100Y"
+          ]
+        },
+        {
+          "size": "305/30 R19",
+          "key": "s305/666 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 666,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "325/30 R19",
+          "key": "s325/678 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 678,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "235/35 R20",
+          "key": "s235/673 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 673,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "88Y"
+          ]
+        },
+        {
+          "size": "245/30 R20",
+          "key": "s245/655 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 655,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "90Y"
+          ]
+        },
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "255/30 R20",
+          "key": "s255/661 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 661,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "92Y"
+          ]
+        },
+        {
+          "size": "255/35 R20",
+          "key": "s255/687 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 687,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "265/30 R20",
+          "key": "s265/667 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 667,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "285/35 R20",
+          "key": "s285/708 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 708,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "295/30 R20",
+          "key": "s295/685 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 685,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "295/35 R20",
+          "key": "s295/715 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 715,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "315/30 R20",
+          "key": "s315/697 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 697,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "305/30 R21",
+          "key": "s305/716 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 716,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "315/30 R21",
+          "key": "s315/722 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 722,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "325/30 R21",
+          "key": "s325/728 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 728,
+          "aspect": 30,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "108Y"
+          ]
+        },
+        {
+          "size": "355/25 R21",
+          "key": "s355/711 R21",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 355,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 711,
+          "aspect": 25,
+          "rimIn": 21,
+          "rimMm": 533.4,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "107Y"
+          ]
+        },
+        {
+          "size": "285/40 R22",
+          "key": "s285/787 R22",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 787,
+          "aspect": 40,
+          "rimIn": 22,
+          "rimMm": 558.8,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "110Y"
+          ]
+        },
+        {
+          "size": "325/35 R22",
+          "key": "s325/786 R22",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 786,
+          "aspect": 35,
+          "rimIn": 22,
+          "rimMm": 558.8,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "114Y"
+          ]
+        }
+      ],
+      "attribution": []
+    },
+    {
+      "id": "yokohama/advan-a052",
+      "uid": "01a24da1-8c73-79af-81ff-404fa7206e38",
+      "make": {
+        "id": "yokohama",
+        "name": "Yokohama",
+        "names": {
+          "en": "Yokohama",
+          "es": "Yokohama",
+          "ja": "ヨコハマ"
+        },
+        "external": [
+          {
+            "system": "wikidata",
+            "id": "Q1471756",
+            "scope": "make"
+          }
+        ]
+      },
+      "name": "Advan A052",
+      "names": {
+        "en": "Advan A052",
+        "es": "Advan A052",
+        "ja": "Advan A052"
+      },
+      "external": [],
+      "category": "track-day",
+      "years": null,
+      "sizes": [
+        {
+          "size": "185/60 R13",
+          "key": "s185/552 R13",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 185,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 552,
+          "aspect": 60,
+          "rimIn": 13,
+          "rimMm": 330.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "80V"
+          ]
+        },
+        {
+          "size": "205/60 R13",
+          "key": "s205/576 R13",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 576,
+          "aspect": 60,
+          "rimIn": 13,
+          "rimMm": 330.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "86V"
+          ]
+        },
+        {
+          "size": "185/55 R14",
+          "key": "s185/559 R14",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 185,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 559,
+          "aspect": 55,
+          "rimIn": 14,
+          "rimMm": 355.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "80V"
+          ]
+        },
+        {
+          "size": "185/60 R14",
+          "key": "s185/578 R14",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 185,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 578,
+          "aspect": 60,
+          "rimIn": 14,
+          "rimMm": 355.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "86V"
+          ]
+        },
+        {
+          "size": "195/50 R15",
+          "key": "s195/576 R15",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 195,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 576,
+          "aspect": 50,
+          "rimIn": 15,
+          "rimMm": 381,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "86V"
+          ]
+        },
+        {
+          "size": "195/55 R15",
+          "key": "s195/596 R15",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 195,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 596,
+          "aspect": 55,
+          "rimIn": 15,
+          "rimMm": 381,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "89V"
+          ]
+        },
+        {
+          "size": "205/50 R15",
+          "key": "s205/586 R15",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 586,
+          "aspect": 50,
+          "rimIn": 15,
+          "rimMm": 381,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "89V"
+          ]
+        },
+        {
+          "size": "225/50 R15",
+          "key": "s225/606 R15",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 606,
+          "aspect": 50,
+          "rimIn": 15,
+          "rimMm": 381,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "95V"
+          ]
+        },
+        {
+          "size": "195/50 R16",
+          "key": "s195/601 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 195,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 601,
+          "aspect": 50,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "88W"
+          ]
+        },
+        {
+          "size": "205/50 R16",
+          "key": "s205/611 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 611,
+          "aspect": 50,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "91W"
+          ]
+        },
+        {
+          "size": "205/55 R16",
+          "key": "s205/632 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 632,
+          "aspect": 55,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "94W"
+          ]
+        },
+        {
+          "size": "225/45 R16",
+          "key": "s225/609 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 609,
+          "aspect": 45,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "93W"
+          ]
+        },
+        {
+          "size": "225/50 R16",
+          "key": "s225/631 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 631,
+          "aspect": 50,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "96W"
+          ]
+        },
+        {
+          "size": "245/45 R16",
+          "key": "s245/627 R16",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 627,
+          "aspect": 45,
+          "rimIn": 16,
+          "rimMm": 406.4,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "94W"
+          ]
+        },
+        {
+          "size": "205/40 R17",
+          "key": "s205/596 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 596,
+          "aspect": 40,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "84W"
+          ]
+        },
+        {
+          "size": "205/45 R17",
+          "key": "s205/616 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 205,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 616,
+          "aspect": 45,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "88W"
+          ]
+        },
+        {
+          "size": "215/40 R17",
+          "key": "s215/604 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 215,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 604,
+          "aspect": 40,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "87W"
+          ]
+        },
+        {
+          "size": "215/45 R17",
+          "key": "s215/625 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 215,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 625,
+          "aspect": 45,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "91W"
+          ]
+        },
+        {
+          "size": "225/45 R17",
+          "key": "s225/634 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 45,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "94W"
+          ]
+        },
+        {
+          "size": "235/45 R17",
+          "key": "s235/643 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 643,
+          "aspect": 45,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "97W"
+          ]
+        },
+        {
+          "size": "245/40 R17",
+          "key": "s245/628 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 628,
+          "aspect": 40,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "95W"
+          ]
+        },
+        {
+          "size": "255/40 R17",
+          "key": "s255/636 R17",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 636,
+          "aspect": 40,
+          "rimIn": 17,
+          "rimMm": 431.8,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "98W"
+          ]
+        },
+        {
+          "size": "225/35 R18",
+          "key": "s225/615 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 615,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "87Y"
+          ]
+        },
+        {
+          "size": "225/40 R18",
+          "key": "s225/637 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 225,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 637,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "92Y"
+          ]
+        },
+        {
+          "size": "235/40 R18",
+          "key": "s235/645 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 645,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "235/45 R18",
+          "key": "s235/669 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 669,
+          "aspect": 45,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "245/40 R18",
+          "key": "s245/653 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 653,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "255/35 R18",
+          "key": "s255/636 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 636,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        },
+        {
+          "size": "255/40 R18",
+          "key": "s255/661 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 661,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "265/35 R18",
+          "key": "s265/643 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 643,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "97Y"
+          ]
+        },
+        {
+          "size": "265/40 R18",
+          "key": "s265/669 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 669,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "265/45 R18",
+          "key": "s265/696 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 696,
+          "aspect": 45,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "275/40 R18",
+          "key": "s275/677 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 677,
+          "aspect": 40,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "295/30 R18",
+          "key": "s295/634 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 634,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "295/35 R18",
+          "key": "s295/664 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 664,
+          "aspect": 35,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "315/30 R18",
+          "key": "s315/646 R18",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 315,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 646,
+          "aspect": 30,
+          "rimIn": 18,
+          "rimMm": 457.2,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "235/35 R19",
+          "key": "s235/647 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 647,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "91Y"
+          ]
+        },
+        {
+          "size": "235/40 R19",
+          "key": "s235/671 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 671,
+          "aspect": 40,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "96Y"
+          ]
+        },
+        {
+          "size": "245/35 R19",
+          "key": "s245/654 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 654,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "255/35 R19",
+          "key": "s255/661 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 661,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "96Y"
+          ]
+        },
+        {
+          "size": "265/30 R19",
+          "key": "s265/642 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 642,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "93Y"
+          ]
+        },
+        {
+          "size": "265/35 R19",
+          "key": "s265/668 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 668,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "98Y"
+          ]
+        },
+        {
+          "size": "265/40 R19",
+          "key": "s265/695 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 695,
+          "aspect": 40,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "275/35 R19",
+          "key": "s275/675 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 275,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 675,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "100Y"
+          ]
+        },
+        {
+          "size": "285/35 R19",
+          "key": "s285/682 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 682,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        },
+        {
+          "size": "295/30 R19",
+          "key": "s295/660 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 660,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "100Y"
+          ]
+        },
+        {
+          "size": "295/35 R19",
+          "key": "s295/689 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 689,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "305/30 R19",
+          "key": "s305/666 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 666,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "102Y"
+          ]
+        },
+        {
+          "size": "305/35 R19",
+          "key": "s305/696 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 696,
+          "aspect": 35,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "106Y"
+          ]
+        },
+        {
+          "size": "325/30 R19",
+          "key": "s325/678 R19",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 325,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 678,
+          "aspect": 30,
+          "rimIn": 19,
+          "rimMm": 482.6,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "105Y"
+          ]
+        },
+        {
+          "size": "235/35 R20",
+          "key": "s235/673 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 235,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 673,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "92Y"
+          ]
+        },
+        {
+          "size": "245/30 R20",
+          "key": "s245/655 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 655,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "90Y"
+          ]
+        },
+        {
+          "size": "245/35 R20",
+          "key": "s245/680 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 245,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 680,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "95Y"
+          ]
+        },
+        {
+          "size": "255/40 R20",
+          "key": "s255/712 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 255,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 712,
+          "aspect": 40,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "265/30 R20",
+          "key": "s265/667 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 667,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "94Y"
+          ]
+        },
+        {
+          "size": "265/35 R20",
+          "key": "s265/694 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 265,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 694,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "285/30 R20",
+          "key": "s285/679 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 679,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "99Y"
+          ]
+        },
+        {
+          "size": "285/35 R20",
+          "key": "s285/708 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 285,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 708,
+          "aspect": 35,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": true,
+          "above300": true,
+          "measured": null,
+          "service": [
+            "104Y"
+          ]
+        },
+        {
+          "size": "295/30 R20",
+          "key": "s295/685 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 295,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 685,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "101Y"
+          ]
+        },
+        {
+          "size": "305/30 R20",
+          "key": "s305/691 R20",
+          "form": "metric",
+          "construction": "radial",
+          "sectionWidthMm": 305,
+          "treadWidthMm": null,
+          "nominalWidthMm": null,
+          "diameterMm": 691,
+          "aspect": 30,
+          "rimIn": 20,
+          "rimMm": 508,
+          "zr": false,
+          "above300": false,
+          "measured": null,
+          "service": [
+            "103Y"
+          ]
+        }
+      ],
+      "attribution": []
+    }
+  ]
+}

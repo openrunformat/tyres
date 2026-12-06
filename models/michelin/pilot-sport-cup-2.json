@@ -1,0 +1,79 @@
+{
+  "uid": "01a24da1-8ba7-7655-b5a0-b6fd6eff07c0",
+  "id": "michelin/pilot-sport-cup-2",
+  "make": {
+    "id": "michelin",
+    "name": "Michelin",
+    "names": { "en": "Michelin", "es": "Michelin", "ja": "ミシュラン" },
+    "external": [{ "system": "wikidata", "id": "Q151107", "scope": "make" }]
+  },
+  "name": "Pilot Sport Cup 2",
+  "names": { "en": "Pilot Sport Cup 2", "es": "Pilot Sport Cup 2", "ja": "Pilot Sport Cup 2" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "235/35 R19", "zr": true, "above300": true, "service": ["91Y"] },
+    { "size": "235/40 R19", "zr": true, "above300": true, "service": ["96Y"] },
+    { "size": "245/35 R19", "zr": true, "above300": true, "service": ["93Y"] },
+    { "size": "255/35 R19", "zr": true, "above300": true, "service": ["96Y"] },
+    { "size": "265/35 R19", "zr": true, "above300": true, "service": ["98Y"] },
+    { "size": "275/35 R19", "zr": true, "above300": true, "service": ["100Y"] },
+    { "size": "305/30 R19", "zr": true, "above300": true, "service": ["102Y"] },
+    { "size": "325/30 R19", "zr": true, "above300": true, "service": ["105Y"] },
+    { "size": "245/30 R20", "zr": true, "above300": true, "service": ["90Y"] },
+    { "size": "245/35 R20", "zr": true, "above300": true, "service": ["95Y", "91Y"] },
+    { "size": "255/35 R20", "zr": true, "above300": true, "service": ["97Y"] },
+    { "size": "265/35 R20", "zr": true, "above300": true, "service": ["95Y", "99Y"] },
+    { "size": "285/30 R20", "zr": true, "above300": true, "service": ["99Y"] },
+    { "size": "295/30 R20", "zr": true, "above300": true, "service": ["101Y"] },
+    { "size": "305/30 R20", "zr": true, "above300": true, "service": ["103Y"] },
+    { "size": "305/35 R20", "zr": true, "above300": true, "service": ["107Y"] },
+    { "size": "315/30 R20", "zr": true, "above300": true, "service": ["104Y"] },
+    { "size": "325/30 R20", "zr": true, "above300": true, "service": ["106Y"] },
+    { "size": "335/30 R20", "zr": true, "above300": true, "service": ["108Y"] },
+    { "size": "345/30 R20", "zr": true, "above300": true, "service": ["106Y"] },
+    { "size": "275/35 R21", "zr": true, "above300": true, "service": ["103Y"] },
+    { "size": "315/30 R21", "zr": true, "above300": true, "service": ["105Y"] },
+    { "size": "325/30 R21", "zr": true, "above300": true, "service": ["104Y", "108Y"] },
+    { "size": "335/30 R21", "zr": true, "above300": true, "service": ["109Y"] },
+    { "size": "345/30 R21", "zr": true, "above300": true, "service": ["111Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "michelin-cup-2",
+      "method": "official",
+      "source": "Michelin, MICHELIN Pilot Sport Cup 2 product page with its size list, michelin.co.uk",
+      "url": "https://www.michelin.co.uk/auto/tyres/michelin-pilot-sport-cup-2",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Sizes of the Pilot Sport Cup 2 listed on the page on 7 December 2026, with load index and speed symbol. Sizes listed only for the Pilot Sport Cup 2 Connect, a different tyre, are left out. Michelin describes the tyre as track-oriented and road-legal: category track-day."
+    },
+    {
+      "id": "porsche-ti-03-15",
+      "method": "official",
+      "source": "Porsche AG, Technical Information 03/15, Approved Wheels and Tires, 911 GT3 (991) / 911 GT3 RS (991), model years 2014 to 2016, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10074881-3639.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Michelin Pilot Sport Cup 2 approved for the 991 GT3 (N0) in 245/35 ZR 20 91Y front and 305/30 ZR 20 103Y rear and for the 991 GT3 RS (N1) in 265/35 ZR 20 99Y front and 325/30 ZR 21 108Y rear. Size 245/35 ZR20 91Y is not on the maker's page and is recorded from this bulletin."
+    },
+    {
+      "id": "eprel",
+      "method": "published",
+      "source": "European Product Registry for Energy Labelling (EPREL), European Commission: tyre entries 409460, 411015, 408949, 410197, as declared by the supplier",
+      "url": "https://eprel.ec.europa.eu/qr/409460",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Entries 409460: 235/35 ZR19 91Y, 411015: 305/30 ZR19 102Y, 408949: 245/35 ZR19 93Y and 410197: 325/30 ZR19 105Y, all Pilot Sport Cup 2 N0. They confirm the sizes the 997 GT3 and GT3 RS bulletins approve. Entry addresses: https://eprel.ec.europa.eu/qr/409460, https://eprel.ec.europa.eu/qr/411015, https://eprel.ec.europa.eu/qr/408949, https://eprel.ec.europa.eu/qr/410197."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Michelin (Q151107)",
+      "url": "https://www.wikidata.org/wiki/Q151107",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

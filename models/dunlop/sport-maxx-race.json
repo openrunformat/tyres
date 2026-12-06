@@ -1,0 +1,40 @@
+{
+  "uid": "01a24da1-8c3b-7aee-977c-c21d89108068",
+  "id": "dunlop/sport-maxx-race",
+  "make": {
+    "id": "dunlop",
+    "name": "Dunlop",
+    "names": { "en": "Dunlop", "es": "Dunlop", "ja": "ダンロップ" },
+    "external": [{ "system": "wikidata", "id": "Q168241", "scope": "make" }]
+  },
+  "name": "Sport Maxx Race",
+  "names": { "en": "Sport Maxx Race", "es": "Sport Maxx Race", "ja": "Sport Maxx Race" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "245/35 R20", "zr": true, "above300": true, "service": ["91Y"] },
+    { "size": "265/35 R20", "zr": true, "above300": true, "service": ["99Y"] },
+    { "size": "305/30 R20", "zr": true, "above300": true, "service": ["103Y"] },
+    { "size": "325/30 R21", "zr": true, "above300": true, "service": ["108Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-ti-03-15",
+      "method": "official",
+      "source": "Porsche AG, Technical Information 03/15, Approved Wheels and Tires, 911 GT3 (991) / 911 GT3 RS (991), model years 2014 to 2016, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10074881-3639.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Dunlop Sport Maxx Race (N0) approved for the 991 GT3 in 245/35 ZR 20 91Y front and 305/30 ZR 20 103Y rear and for the 991 GT3 RS in 265/35 ZR 20 99Y front and 325/30 ZR 21 108Y rear. The bulletin says both cars are fitted as standard with tyres made for motor sport: category track-day."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Dunlop (Q168241)",
+      "url": "https://www.wikidata.org/wiki/Q168241",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

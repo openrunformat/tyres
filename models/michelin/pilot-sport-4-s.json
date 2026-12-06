@@ -1,0 +1,38 @@
+{
+  "uid": "01a24da1-8b83-79fc-bba0-d8f53662a892",
+  "id": "michelin/pilot-sport-4-s",
+  "make": {
+    "id": "michelin",
+    "name": "Michelin",
+    "names": { "en": "Michelin", "es": "Michelin", "ja": "ミシュラン" },
+    "external": [{ "system": "wikidata", "id": "Q151107", "scope": "make" }]
+  },
+  "name": "Pilot Sport 4 S",
+  "names": { "en": "Pilot Sport 4 S", "es": "Pilot Sport 4 S", "ja": "Pilot Sport 4 S" },
+  "category": "street",
+  "sizes": [
+    { "size": "245/35 R20", "zr": true, "above300": true, "service": ["95Y"] },
+    { "size": "305/30 R20", "zr": true, "above300": true, "service": ["103Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-ti-37-19",
+      "method": "official",
+      "source": "Porsche AG, Technical Information 37/19, Approved Wheels and Tires, 991 II 911 GT2 RS / 911 GT3 RS / 911 GT3 / 911 Touring / 911 Speedster, model year 2018 on, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10173007-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Michelin Pilot Sport 4S (N0) approved for the 991 II 911 GT3, Touring and Speedster in 245/35 ZR 20 95Y front and 305/30 ZR 20 103Y rear. Only these two sizes are recorded; the tyre is made in many more."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Michelin (Q151107)",
+      "url": "https://www.wikidata.org/wiki/Q151107",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

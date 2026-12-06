@@ -1,0 +1,38 @@
+{
+  "uid": "01a24da1-8c61-73d3-8e82-eb06939350c1",
+  "id": "goodyear/eagle-f1-supersport-rs",
+  "make": {
+    "id": "goodyear",
+    "name": "Goodyear",
+    "names": { "en": "Goodyear", "es": "Goodyear", "ja": "グッドイヤー" },
+    "external": [{ "system": "wikidata", "id": "Q620875", "scope": "make" }]
+  },
+  "name": "Eagle F1 SuperSport RS",
+  "names": { "en": "Eagle F1 SuperSport RS", "es": "Eagle F1 SuperSport RS", "ja": "Eagle F1 SuperSport RS" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "265/35 R20", "zr": true, "above300": true, "service": ["99Y"] },
+    { "size": "325/30 R21", "zr": true, "above300": true, "service": ["108Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-ti-37-19",
+      "method": "official",
+      "source": "Porsche AG, Technical Information 37/19, Approved Wheels and Tires, 991 II 911 GT2 RS / 911 GT3 RS / 911 GT3 / 911 Touring / 911 Speedster, model year 2018 on, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10173007-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Goodyear Eagle F1 Super Sport RS (N0) approved for the 991 II GT2 RS and GT3 RS in 265/35 ZR 20 99Y front and 325/30 ZR 21 108Y rear, where the bulletin says the cars are fitted as standard with tyres made for motor sport: category track-day. Only these two sizes are recorded."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Goodyear (Q620875)",
+      "url": "https://www.wikidata.org/wiki/Q620875",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

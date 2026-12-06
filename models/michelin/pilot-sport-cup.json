@@ -1,0 +1,49 @@
+{
+  "uid": "01a24da1-8b95-7e21-b3b7-908d8cf5673e",
+  "id": "michelin/pilot-sport-cup",
+  "make": {
+    "id": "michelin",
+    "name": "Michelin",
+    "names": { "en": "Michelin", "es": "Michelin", "ja": "ミシュラン" },
+    "external": [{ "system": "wikidata", "id": "Q151107", "scope": "make" }]
+  },
+  "name": "Pilot Sport Cup",
+  "names": { "en": "Pilot Sport Cup", "es": "Pilot Sport Cup", "ja": "Pilot Sport Cup" },
+  "category": "track-day",
+  "sizes": [
+    { "size": "235/35 R19", "zr": true, "above300": true, "service": ["87Y"] },
+    { "size": "245/35 R19", "zr": true, "above300": true, "service": ["89Y"] },
+    { "size": "305/30 R19", "zr": true, "above300": true, "service": ["102Y"] },
+    { "size": "325/30 R19", "zr": true, "above300": true, "service": ["101Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-mc-77-21",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 77/21, Approved Summer Tires, Wheels and Spacers, 911 GT3 (997) / 911 GT3 RS (997), model years 2007 to 2008, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10203035-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Michelin Pilot Sport Cup (N1, or N0 mixed with N1) approved for the 997 GT3 and GT3 RS of model years 2007 and 2008 in 235/35 ZR 19 87Y front and 305/30 ZR 19 102Y rear. The bulletin says the GT3 and GT3 RS are fitted as standard with tyres made for motor sport: category track-day."
+    },
+    {
+      "id": "porsche-mc-80-21",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 80/21 (revision of 2024), Approved Summer Tires and Wheels, 911 GT3 (997) / 911 GT3 RS (997), model years 2010 to 2011, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005769-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Michelin Pilot Sport Cup (N1) approved for the 997 GT3 of model years 2010 and 2011 in 235/35 ZR 19 87Y front and 305/30 ZR 19 102Y rear, and for the 997 GT3 RS in 245/35 ZR 19 89Y front and 325/30 ZR 19 101Y rear."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Michelin (Q151107)",
+      "url": "https://www.wikidata.org/wiki/Q151107",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

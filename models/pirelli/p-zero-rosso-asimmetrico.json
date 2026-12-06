@@ -1,0 +1,47 @@
+{
+  "uid": "01a24da1-8bdf-7762-9ecf-fce1b92ce6cb",
+  "id": "pirelli/p-zero-rosso-asimmetrico",
+  "make": {
+    "id": "pirelli",
+    "name": "Pirelli",
+    "names": { "en": "Pirelli", "es": "Pirelli", "ja": "ピレリ" },
+    "external": [{ "system": "wikidata", "id": "Q207770", "scope": "make" }]
+  },
+  "name": "P Zero Rosso Asimmetrico",
+  "names": { "en": "P Zero Rosso Asimmetrico", "es": "P Zero Rosso Asimmetrico", "ja": "P Zero Rosso Asimmetrico" },
+  "category": "street",
+  "sizes": [
+    { "size": "235/40 R18", "zr": true, "above300": true, "service": ["91Y"] },
+    { "size": "295/30 R18", "zr": true, "above300": true, "service": ["98Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-mc-68-20",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 68/20, Approved Tires and Wheels, 911 GT3 (996) / 911 GT3 RS (996), model years 2004 to 2005, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198976-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Pirelli P-Zero Rosso Asimmetrico (N4; N5 also allowed) approved as a summer tyre of the 996 GT3 and GT3 RS in 235/40 ZR 18 front and 295/30 ZR 18 rear, with EPREL entries 595113 (front) and 595114 (rear)."
+    },
+    {
+      "id": "eprel",
+      "method": "published",
+      "source": "European Product Registry for Energy Labelling (EPREL), European Commission: tyre entries 595113, 595114, as declared by the supplier",
+      "url": "https://eprel.ec.europa.eu/qr/595113",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Entries 595113: 235/40 ZR18 91Y and 595114: 295/30 ZR18 98Y, the tyres named in the bulletin. Entry addresses: https://eprel.ec.europa.eu/qr/595113, https://eprel.ec.europa.eu/qr/595114."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Pirelli (Q207770)",
+      "url": "https://www.wikidata.org/wiki/Q207770",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

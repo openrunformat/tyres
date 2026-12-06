@@ -1,0 +1,47 @@
+{
+  "uid": "01a24da1-8bcc-728b-b8b3-2ad9bf7fc595",
+  "id": "pirelli/p-zero-asimmetrico",
+  "make": {
+    "id": "pirelli",
+    "name": "Pirelli",
+    "names": { "en": "Pirelli", "es": "Pirelli", "ja": "ピレリ" },
+    "external": [{ "system": "wikidata", "id": "Q207770", "scope": "make" }]
+  },
+  "name": "P Zero Asimmetrico",
+  "names": { "en": "P Zero Asimmetrico", "es": "P Zero Asimmetrico", "ja": "P Zero Asimmetrico" },
+  "category": "street",
+  "sizes": [
+    { "size": "225/40 R18", "zr": true },
+    { "size": "285/30 R18", "zr": true, "above300": true, "service": ["93Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-mc-67-20",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 67/20, Approved Tires and Wheels, 911 GT3 (996), model years 2000 to 2001, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198975-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Pirelli P-Zero Asimmetrico (N4) approved as a summer tyre of the 996 GT3 in 225/40 ZR 18 front and 285/30 ZR 18 rear, with EPREL entry 595112 for the rear tyre."
+    },
+    {
+      "id": "eprel",
+      "method": "published",
+      "source": "European Product Registry for Energy Labelling (EPREL), European Commission: tyre entry 595112, as declared by the supplier",
+      "url": "https://eprel.ec.europa.eu/qr/595112",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Entry 595112, the rear tyre named in the bulletin: 285/30 ZR18 93Y."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Pirelli (Q207770)",
+      "url": "https://www.wikidata.org/wiki/Q207770",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

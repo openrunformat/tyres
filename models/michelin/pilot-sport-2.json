@@ -1,0 +1,47 @@
+{
+  "uid": "01a24da1-8b71-7ec4-bcc8-6ab7ad71131a",
+  "id": "michelin/pilot-sport-2",
+  "make": {
+    "id": "michelin",
+    "name": "Michelin",
+    "names": { "en": "Michelin", "es": "Michelin", "ja": "ミシュラン" },
+    "external": [{ "system": "wikidata", "id": "Q151107", "scope": "make" }]
+  },
+  "name": "Pilot Sport 2",
+  "names": { "en": "Pilot Sport 2", "es": "Pilot Sport 2", "ja": "Pilot Sport 2" },
+  "category": "street",
+  "sizes": [
+    { "size": "235/40 R18", "zr": true, "above300": true, "service": ["95Y"] },
+    { "size": "295/30 R18", "zr": true, "above300": true, "service": ["98Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-mc-68-20",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 68/20, Approved Tires and Wheels, 911 GT3 (996) / 911 GT3 RS (996), model years 2004 to 2005, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198976-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Michelin Pilot Sport 2 (N4, or N2 mixed with N4) approved as a summer tyre of the 996 GT3 and GT3 RS in 235/40 ZR 18 front and 295/30 ZR 18 rear, with EPREL entries 410964 (front) and 408496 (rear)."
+    },
+    {
+      "id": "eprel",
+      "method": "published",
+      "source": "European Product Registry for Energy Labelling (EPREL), European Commission: tyre entries 410964, 408496, as declared by the supplier",
+      "url": "https://eprel.ec.europa.eu/qr/410964",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Entry 410964: 235/40 ZR18 95Y, Pilot Sport PS2 N4. Entry 408496: 295/30 ZR18 98Y, Pilot Sport PS2 N4. Load indexes and speed symbols of both sizes. Entry addresses: https://eprel.ec.europa.eu/qr/410964, https://eprel.ec.europa.eu/qr/408496."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Michelin (Q151107)",
+      "url": "https://www.wikidata.org/wiki/Q151107",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}

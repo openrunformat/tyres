@@ -1,0 +1,48 @@
+{
+  "uid": "01a24da1-8c29-7da2-8203-e50f7a9a33bd",
+  "id": "continental/contisportcontact-2",
+  "make": {
+    "id": "continental",
+    "name": "Continental",
+    "names": { "en": "Continental", "es": "Continental", "ja": "コンチネンタル" },
+    "external": [{ "system": "wikidata", "id": "Q163241", "scope": "make" }]
+  },
+  "name": "ContiSportContact 2",
+  "names": { "en": "ContiSportContact 2", "es": "ContiSportContact 2", "ja": "ContiSportContact 2" },
+  "category": "street",
+  "sizes": [
+    { "size": "225/40 R18", "zr": true },
+    { "size": "285/30 R18", "zr": true },
+    { "size": "295/30 R18", "zr": true, "above300": true, "service": ["94Y"] }
+  ],
+  "provenance": [
+    {
+      "id": "porsche-mc-67-20",
+      "method": "official",
+      "source": "Porsche AG, Manufacturer's Certificate 67/20, Approved Tires and Wheels, 911 GT3 (996), model years 2000 to 2001, as filed with NHTSA",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10198975-0001.pdf",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Continental ContiSportContact2 (N2) approved as a summer tyre of the 996 GT3 in 225/40 ZR 18 front with 285/30 ZR 18 or 295/30 ZR 18 rear, with EPREL entry 481343 for the 295/30 ZR 18 rear tyre."
+    },
+    {
+      "id": "eprel",
+      "method": "published",
+      "source": "European Product Registry for Energy Labelling (EPREL), European Commission: tyre entry 481343, as declared by the supplier",
+      "url": "https://eprel.ec.europa.eu/qr/481343",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "Entry 481343, the 295/30 ZR 18 rear tyre named in the bulletin: 295/30 ZR18 94Y."
+    },
+    {
+      "id": "wikidata",
+      "method": "published",
+      "source": "Wikidata: Continental (Q163241)",
+      "url": "https://www.wikidata.org/wiki/Q163241",
+      "licence": "CC0-1.0",
+      "contributor": "Open Run Format maintainers",
+      "date": "2026-12-07",
+      "notes": "External id of the make. The tyre model has no item of its own."
+    }
+  ]
+}
