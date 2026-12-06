@@ -4,7 +4,7 @@
   "title": "Open Run Format tyre registry model",
   "type": "object",
   "additionalProperties": false,
-  "required": ["uid", "id", "make", "name", "category", "sizes", "provenance"],
+  "required": ["uid", "id", "make", "name", "sizes", "provenance"],
   "properties": {
     "uid": { "$ref": "#/$defs/uid" },
     "id": { "type": "string", "pattern": "^(?=[a-z0-9-]{2,32}/)[a-z0-9]+(-[a-z0-9]+)*/(?=[a-z0-9-]{2,48}$)[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 81 },

@@ -48,7 +48,8 @@ every file must be useful to many people, so the rules below are strict.
   | `winter` | Road tyre for winter conditions |
 
   The category must follow from a source: the maker's description, or a vehicle maker's document that classes the
-  tyre (for example as a tyre made for motor sport).
+  tyre (for example as a tyre made for motor sport). When no source says what kind of tyre it is, leave `category`
+  out (do not write `null`); the index then gives `null`.
 - `years` (`from`, and `to` once the maker stopped making it) only when a source dates the model.
 
 ## Sizes

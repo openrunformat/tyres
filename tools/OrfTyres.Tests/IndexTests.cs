@@ -29,11 +29,12 @@ public class IndexTests
     }
 
     [Fact]
-    public void Modelo_sin_anos_ni_nombres_da_null_y_listas_vacias()
+    public void Modelo_sin_anos_categoria_ni_nombres_da_null_y_listas_vacias()
     {
         var model = TestRegistry.With(TestRegistry.Model, j =>
         {
             j.Remove("years");
+            j.Remove("category");
             j.Remove("names");
             j.Remove("external");
             j["make"]!.AsObject().Remove("names");
@@ -42,11 +43,17 @@ public class IndexTests
         var text = IndexBuilder.Build(TestRegistry.Create((TestRegistry.Model, model)), GeneratedAt);
         var m = JsonNode.Parse(text)!["models"]![0]!;
         Assert.Null(m["years"]);
+        Assert.True(m.AsObject().ContainsKey("category"));
+        Assert.Null(m["category"]);
         Assert.Empty(m["names"]!.AsObject());
         Assert.Empty(m["external"]!.AsArray());
         Assert.Empty(m["make"]!["names"]!.AsObject());
         AssertSchema(text);
     }
+
+    [Fact]
+    public void Indice_de_version_2() =>
+        Assert.Equal(2, JsonNode.Parse(IndexBuilder.Build(TestRegistry.Create(), GeneratedAt))!["version"]!.GetValue<int>());
 
     [Fact]
     public void Generar_dos_veces_da_los_mismos_bytes()

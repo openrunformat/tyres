@@ -45,7 +45,6 @@ public class ValidatorTests
 
     [Theory]
     [InlineData("sizes")]
-    [InlineData("category")]
     [InlineData("provenance")]
     public void Falta_un_campo_obligatorio(string field) =>
         Assert.Contains(Validate((TestRegistry.Model, ModelWith(j => j.Remove(field)))), f => f.Code == "schema");
@@ -263,6 +262,15 @@ public class ValidatorTests
     public void Cc_by_sin_atribucion() =>
         Assert.Contains(Validate((TestRegistry.Model, ModelWith(j => j["provenance"]![1]!.AsObject().Remove("attribution")))),
             f => f.Code == "provenance" && f.Path == "/provenance/1");
+
+    [Fact]
+    public void Modelo_sin_categoria_es_valido() =>
+        Assert.Empty(Validate((TestRegistry.Model, ModelWith(j => j.Remove("category")))));
+
+    [Fact]
+    public void Categoria_null_en_el_fichero_es_hallazgo_de_esquema() =>
+        Assert.Contains(Validate((TestRegistry.Model, ModelWith(j => j["category"] = null))),
+            f => f.Code == "schema" && f.Path == "/category");
 
     [Fact]
     public void Procedencia_medida_no_se_admite() =>

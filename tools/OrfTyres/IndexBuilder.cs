@@ -35,7 +35,7 @@ public static class IndexBuilder
         using (var w = new Utf8JsonWriter(buffer, options))
         {
             w.WriteStartObject();
-            w.WriteNumber("version", 1);
+            w.WriteNumber("version", 2);
             w.WriteString("generatedAt", generatedAt.ToUniversalTime().ToString("yyyy-MM-dd'T'HH:mm:ss'Z'", CultureInfo.InvariantCulture));
             w.WriteString("source", Source);
             w.WriteString("licence", "CC0-1.0");
@@ -64,7 +64,10 @@ public static class IndexBuilder
         Copy(w, j, "name");
         CopyOr(w, j, "names", () => w.WriteStartObject("names"), () => w.WriteEndObject());
         CopyOr(w, j, "external", () => w.WriteStartArray("external"), () => w.WriteEndArray());
-        Copy(w, j, "category");
+        if (j["category"] is null)
+            w.WriteNull("category");
+        else
+            Copy(w, j, "category");
         if (j["years"] is JsonObject years)
         {
             w.WritePropertyName("years");

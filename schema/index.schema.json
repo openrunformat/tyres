@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": ["version", "generatedAt", "source", "licence", "models"],
   "properties": {
-    "version": { "const": 1 },
+    "version": { "const": 2 },
     "generatedAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
     "source": { "type": "string" },
     "licence": { "const": "CC0-1.0" },
@@ -46,7 +46,7 @@
         "name": { "type": "string" },
         "names": { "$ref": "#/$defs/names" },
         "external": { "type": "array", "items": { "$ref": "#/$defs/external" } },
-        "category": { "enum": ["street", "track-day", "slick", "wet", "winter"] },
+        "category": { "enum": ["street", "track-day", "slick", "wet", "winter", null] },
         "years": {
           "type": ["object", "null"],
           "additionalProperties": false,
